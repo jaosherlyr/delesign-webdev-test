@@ -1,0 +1,589 @@
+:root {
+    --color-black: #464646;
+    --color-gray: #e6e6e6;
+
+    --color-primary: #00aef1;
+    --color-primary-light: #00bff3;
+
+    --color-secondary: #f4aa0c;
+    --color-secondary-dark: #e59e07;
+}
+
+body {
+    margin      : 0;
+    font-family : "Open Sans", sans-serif;
+    color       : var(--color-black);
+}
+
+/*-- WAVES --*/
+.wave {
+    position : absolute;
+    width    : 100%;
+    left     : 0;
+}
+
+.wave-blue {
+    z-index : 3;
+}
+
+.wave-lightblue {
+    z-index : 2;
+}
+
+.wave-gray {
+    top     : -80px;
+    z-index : 1;
+}
+
+.waves-bottom {
+    transform: scaleY(-1);
+}
+
+
+/*-- COMMONS --*/
+.header, .hero, .features, .works, .footer, .testimonials {
+    position : relative;
+    z-index : 4;
+}
+
+.subtitle {
+    color : var(--color-primary);
+}
+
+.btn-secondary {
+    margin        : 2em 0;
+    padding       : 0.3em 0.8em;
+    width         : fit-content;
+    white-space   : nowrap;
+    border-radius : 4px;
+    border        : 1px solid var(--color-secondary);
+    color         : var(--color-secondary);
+    min-width     : 12em;
+    justify-items : center;
+    transition    : background-color 0.2s ease-in-out,
+    color 0.2s ease-in-out,
+    transform 0.2s ease-in-out;
+}
+
+.btn-secondary p {
+    margin : 0;
+}
+
+.btn-secondary:hover {
+    background-color : var(--color-secondary);
+    color            : white;
+    transform        : translateY(-0.2em) translateX(0.2em) scale(1.05);
+}
+
+.btn-primary {
+    margin-top       : 2em;
+    padding          : 0 1.5em 0.6em;
+    width            : fit-content;
+    border-radius    : 1em;
+    background-color : var(--color-secondary);
+    border-bottom    : 0.5em solid var(--color-secondary-dark);
+    justify-items    : center;
+    cursor           : pointer;
+    transition       : transform 0.2s ease-in-out;
+    color           : white;
+}
+
+.btn-primary:hover {
+    transform : translateY(-0.2em) translateX(0.2em) scale(1.05);
+}
+
+.btn-primary p,
+.btn-primary h1 {
+    margin : 0;
+}
+
+.text {
+    line-height : 1.8em;
+}
+
+.title {
+    font-weight : 400;
+    font-size   : 2em;
+}
+
+/*-- HEADER --*/
+.header,
+.header-left,
+.header-right,
+.nav {
+    display : flex;
+}
+
+.header {
+    justify-content : space-between;
+    align-items     : center;
+    margin          : 0 8em;
+    padding-top     : 1em;
+    color           : white;
+}
+
+.header-right {
+    align-items : center;
+}
+
+.logo {
+    width  : 16em;
+    cursor : pointer;
+}
+
+.nav {
+    margin-left : 8em;
+}
+
+.nav p {
+    margin-right : 4em;
+}
+
+.nav p,
+.header-right p {
+    white-space : nowrap;
+    cursor      : pointer;
+    transition  : transform 0.2s ease-in-out;
+}
+
+.nav p:hover,
+.header-right p:hover {
+    transform : translateY(-0.2em) scale(1.2);
+}
+
+.auth-start {
+    margin-left   : 2em;
+    padding       : 0.5em 2em;
+    border        : 1px solid white;
+    border-radius : 4px;
+}
+
+/*-- HERO --*/
+.hero {
+    display : flex;
+    margin  : 4em 20em;
+    color   : white;
+}
+
+.hero-left {
+    width : 40%;
+}
+
+.hero-image {
+    height      : 120%;
+    margin-left : 10em;
+}
+
+.hero-action {
+    width         : fit-content;
+    justify-items : right;
+}
+
+.hero-action p {
+    margin-top : 0.5em;
+}
+
+.hero-action i {
+    border-bottom : 1px solid white;
+    cursor        : pointer;
+}
+
+/*-- Features!! --*/
+
+.features {
+    display : flex;
+    margin  : 12em 20em 12em 24em;
+}
+
+.features-left {
+    width : 45%;
+}
+
+.features-text {
+    width : 75%;
+}
+
+/*-- Feature Icons --*/
+
+.features-grid {
+    width                 : 60%;
+    display               : grid;
+    grid-template-columns : repeat(5, 1fr);
+}
+
+.feat {
+    cursor        : pointer;
+    text-align    : center;
+    justify-self  : center;
+    justify-items : center;
+    transition    : color 0.2s ease-in-out;
+    margin        : 0 2em 2em;
+}
+
+.feat p {
+    margin : 0.8em 0 0;
+    width  : 140%;
+}
+
+.feat:hover {
+    color : var(--color-secondary);
+}
+
+.feat:nth-child(5n+1) {
+    transform : translateY(4em);
+}
+
+.feat:nth-child(5n+2) {
+    transform : translateY(3em);
+}
+
+.feat:nth-child(5n+3) {
+    transform : translateY(2em);
+}
+
+.feat:nth-child(5n+4) {
+    transform : translateY(1em);
+}
+
+.feat:nth-child(5n+5) {
+    transform : translateY(0);
+}
+
+.features-grid .feat:nth-child(n+6) {
+    margin-left : 150%;
+}
+
+/*-- Icon Circle --*/
+
+.feat-icon {
+    width  : 3em;
+    height : 3em;
+}
+
+.plus-icon {
+    margin       : 0 !important;
+    line-height  : 0;
+    justify-self : center;
+    font-size    : 5em;
+    color        : var(--color-primary);
+    font-family  : "Nunito", sans-serif;
+    font-weight  : 1000;
+    transition   : color 0.2s ease-in-out;
+}
+
+.feat-icon-container {
+    width            : 5em;
+    height           : 5em;
+    border-radius    : 50%;
+    border           : 2px solid var(--color-gray);
+    background-color : white;
+    text-align       : center;
+    align-content    : center;
+    transition       : transform 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+.feat-icon-container:hover {
+    background-color : rgba(244, 170, 12, 0.7);
+    transform        : scale(1.25);
+    border-color     : var(--color-secondary);
+}
+
+.feat-icon-container p:hover {
+    color : white;
+}
+
+
+/*-- SCHEDULE --*/
+.schedule {
+    justify-items : center;
+    margin-top    : 8em;
+}
+
+.sched-options {
+    display       : flex;
+    border-radius : 8px;
+    overflow      : hidden;
+}
+
+.option h1, .option p {
+    margin : 0;
+    color  : white;
+}
+
+.option {
+    width               : 24em;
+    margin-top          : 1em;
+    height              : 20em;
+    justify-items       : center;
+    align-content       : center;
+    background-size     : cover;
+    background-position : center;
+    background-repeat   : no-repeat;
+    overflow            : hidden;
+    transition          : transform 0.2s ease-in-out, background-size 0.2s ease-in-out;
+}
+
+.day {
+    background-image : url("../media/delesign-day.svg");
+}
+
+.night {
+    background-image : url("../media/delesign-night.svg");
+    margin-left      : 0.2em;
+}
+
+.option:hover {
+    background-size : 110%;
+
+}
+
+.option:hover p,
+.option:hover h1 {
+    transform : scale(1.1);
+}
+
+
+/*-- SERVICES --*/
+.services {
+    justify-items : center;
+    margin: 6em 0 3em;
+}
+
+.services-list {
+    display : flex;
+    gap: 2em;
+}
+
+.service-item {
+    width : 9em;
+    text-align: center;
+    margin-top: 2em;
+    transition: color 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.service-item img {
+    width : 4.5em;
+}
+
+.service-item:hover {
+    color : var(--color-secondary);
+    transform: scale(1.2);
+}
+
+
+/*-- HOW IT WORKS --*/
+.works {
+    display : flex;
+    margin: 10em 32em;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.work-text {
+    width: 80%;
+    margin-bottom: 3em;
+}
+
+.works img {
+    height : 24em;
+}
+
+
+/*-- TESTIMONIALS --*/
+.testimonials {
+    display: flex;
+    justify-content: center;
+}
+* { box-sizing : border-box; }
+
+.content-slider {
+    border: 1px solid transparnt;
+    justify-self: center;
+}
+
+.scroll-wrapper,
+.content-slider {
+    position: relative;
+    display: block;
+    height: 35em;
+    width: 75em;
+}
+
+.scroll-wrapper {
+    overflow: hidden;
+}
+
+.card-wrapper {
+    /* border: 1px solid gainsboro; */
+    display: inline-block;
+    width: 25em;
+    height: 35em;
+    transition: all 300ms ease-in-out;
+    position: absolute;
+}
+
+.card {
+    margin: 0 1.5em;
+    height: 100%;
+    padding: 2em;
+    border: 2px solid var(--color-gray);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.slider {
+    transition: all 300ms ease-in-out;
+    position: absolute;
+    top: calc(50% - 0.7rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1;
+    opacity: 0;
+}
+
+.slider:hover {
+    transform: scale(1.5);
+}
+
+.slider:focus {
+    opacity: 0.7;
+}
+
+.slider.left {
+    left: -2em;
+}
+
+.slider.right {
+    right: -2em;
+}
+
+.card-image {
+    width : 10em;
+    border-radius: 50%;
+    margin-bottom : 2em;
+}
+
+.testimonial-text {
+    width : 18.5em;
+    margin-bottom: 2em;
+}
+
+.name, .card-title {
+    margin: 0;
+}
+
+/*-- GUARANTEE --*/
+.guarantee {
+    justify-items: center;
+    position: relative;
+    margin-top: 10em;
+}
+
+.guarantee-text {
+    width : 36%;
+    text-align: center;
+}
+
+.guarantee-action {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    margin-bottom: -17em;
+}
+
+.guarantee-action img {
+    top: 0;
+    width: 30em;
+}
+
+.guarantee-btn {
+    position: absolute;
+    margin-top: 1.5em;
+    z-index: 3 !important;
+}
+
+/*-- FOOTER --*/
+.footer {
+    color : white;
+    margin : 4em 16em;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+}
+
+.footer-line {
+    flex: 1;
+    border: none;
+    border-top: 1px solid white;
+}
+
+.footer-socials {
+    display: flex;
+}
+
+.socials {
+    border: 1.5px solid white;
+    margin-left: 1em;
+    border-radius: 50%;
+    height: 3em;
+    width: 3em;
+    align-content: center;
+    text-align: center;
+}
+
+.socials svg {
+    width : 2em;
+    height : 2em;
+}
+
+.socials, .footer-item {
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.socials:hover {
+    transform : scale(1.2);
+}
+
+.footer-item:hover {
+    transform : translateX(1.5em) scale(1.2);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2em;
+    width: 100%;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
+    width: 60%;
+}
+
+.footer-contact {
+    width: 10%;
+}
+
+.contact {
+    margin-top: 2em;
+}
+
+.year {
+    justify-self: center;
+}
